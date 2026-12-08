@@ -62,8 +62,8 @@ Status: ✅ written · ⬜ planned. The live dashboard is [`PROGRESS.md`](PROGRE
 | 7 | [Day 7: Checkpoint 1: First Conversations](days/day-007.md) | Review of Days 1-6 | Role-play: meeting someone for the first time | Guided paragraph (60 words) | ✅ |
 | 8 | [Day 8: There Is a Table in the Room: Place](days/day-008.md) | there is/are; prepositions of place | Describing your home and workplace | Describe a room | ✅ |
 | 9 | [Day 9: Some Coffee, Any Sugar? Quantity](days/day-009.md) | Countable and uncountable nouns; some/any/much/many | Ordering food and drink | Shopping list and a short note | ✅ |
-| 10 | Day 10: Bigger, Better, Cheaper: Comparison | Adjectives; basic comparatives; intensifiers very/really/quite | Comparing two products | A short comparison review | ⬜ |
-| 11 | Day 11: Can You...? Ability and Permission | can/can't for ability and permission | Skills, hobbies, and asking permission | A short application note | ⬜ |
+| 10 | [Day 10: Bigger, Better, Cheaper: Comparison](days/day-010.md) | Adjectives; basic comparatives; intensifiers very/really/quite | Comparing two products | A short comparison review | ✅ |
+| 11 | [Day 11: Can You...? Ability and Permission](days/day-011.md) | can/can't for ability and permission | Skills, hobbies, and asking permission | A short application note | ✅ |
 | 12 | Day 12: Always, Sometimes, Never: Habits and Time | Adverbs of frequency; prepositions of time; time expressions | Habits, schedules, and appointments | Weekly schedule and a confirming email | ⬜ |
 | 13 | Day 13: Turn Left, Don't Stop: Instructions | Imperatives; let's; object pronouns | Giving instructions and directions | Write simple instructions | ⬜ |
 | 14 | Day 14: Right Now: Present Continuous | Present continuous: form, meaning, and spelling | Phone call: what is happening now? | Postcard or text message | ⬜ |

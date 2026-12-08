@@ -18,6 +18,8 @@
     - [Day 7 · Checkpoint 1: First Conversations](days/day-007.md)
     - [Day 8 · There Is a Table in the Room: Place](days/day-008.md)
     - [Day 9 · Some Coffee, Any Sugar? Quantity](days/day-009.md)
+    - [Day 10 · Bigger, Better, Cheaper: Comparison](days/day-010.md)
+    - [Day 11 · Can You...? Ability and Permission](days/day-011.md)
 - **2 · Elementary (A2)**
   - [Overview](modules/02-elementary.md)
 - **3 · Intermediate (B1)**
