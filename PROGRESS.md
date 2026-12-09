@@ -28,8 +28,8 @@ English 120: Zero to Confident
 
 | Day | Lesson | Words | Updated |
 | --- | --- | --- | --- |
-| 11 | [Can You...? Ability and Permission](days/day-011.md) | 0 | 2026-12-09 |
-| 10 | [Bigger, Better, Cheaper: Comparison](days/day-010.md) | 0 | 2026-12-09 |
+| 11 | [Can You...? Ability and Permission](days/day-011.md) | 2077 | 2026-12-09 |
+| 10 | [Bigger, Better, Cheaper: Comparison](days/day-010.md) | 2018 | 2026-12-09 |
 | 9 | [Some Coffee, Any Sugar? Quantity](days/day-009.md) | 1976 | 2026-11-10 |
 | 8 | [There Is a Table in the Room: Place](days/day-008.md) | 1831 | 2026-11-10 |
 | 7 | [Checkpoint 1: First Conversations](days/day-007.md) | 1330 | 2026-11-10 |
