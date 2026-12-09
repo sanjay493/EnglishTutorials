@@ -189,7 +189,7 @@ AUTHOR NOTES (delete before publishing)
 | Choose the right register when speaking | ☐ | ☐ | ☐ |
 | Write the target text type | ☐ | ☐ | ☐ |
 
-**Score: __ / 20** <!-- from the exercises -->
+**Score: __ / {{SCORE_TOTAL}}** <!-- SCORE_TOTAL = 1 point per item in Exercises 1-3, plus the points for Exercise 4. Count them; never copy another lesson's total. -->
 
 ## Tomorrow
 
