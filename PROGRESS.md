@@ -4,14 +4,14 @@
 
 ```text
 English 120: Zero to Confident
-██░░░░░░░░░░░░░░░░░░░░░░  9/120 lessons  (8%)
+██░░░░░░░░░░░░░░░░░░░░░░  11/120 lessons  (9%)
 ```
 
-**9 of 120 lessons written.** 111 still planned.
+**11 of 120 lessons written.** 109 still planned.
 
 | Module | Level | Written | Progress |
 | --- | --- | --- | --- |
-| [1. Foundations](modules/01-foundations.md) | A1 | 9/15 | `███████░░░░░` |
+| [1. Foundations](modules/01-foundations.md) | A1 | 11/15 | `█████████░░░` |
 | [2. Elementary](modules/02-elementary.md) | A2 | 0/15 | `░░░░░░░░░░░░` |
 | [3. Intermediate](modules/03-intermediate.md) | B1 | 0/15 | `░░░░░░░░░░░░` |
 | [4. Upper-Intermediate I](modules/04-upper-intermediate-one.md) | B2 | 0/15 | `░░░░░░░░░░░░` |
@@ -22,17 +22,17 @@ English 120: Zero to Confident
 
 ## Next up
 
-**Day 10 · Bigger, Better, Cheaper: Comparison** — Adjectives; basic comparatives; intensifiers very/really/quite. Speaking: Comparing two products. Writing: A short comparison review.
+**Day 12 · Always, Sometimes, Never: Habits and Time** — Adverbs of frequency; prepositions of time; time expressions. Speaking: Habits, schedules, and appointments. Writing: Weekly schedule and a confirming email.
 
 ## Recently added
 
 | Day | Lesson | Words | Updated |
 | --- | --- | --- | --- |
+| 11 | [Can You...? Ability and Permission](days/day-011.md) | 2077 | 2026-12-09 |
+| 10 | [Bigger, Better, Cheaper: Comparison](days/day-010.md) | 2018 | 2026-12-09 |
 | 9 | [Some Coffee, Any Sugar? Quantity](days/day-009.md) | 1976 | 2026-11-10 |
 | 8 | [There Is a Table in the Room: Place](days/day-008.md) | 1831 | 2026-11-10 |
 | 7 | [Checkpoint 1: First Conversations](days/day-007.md) | 1330 | 2026-11-10 |
-| 6 | [Do You...? Yes, I Do: Questions](days/day-006.md) | 1380 | 2026-11-10 |
-| 5 | [Every Day Is the Same: Present Simple](days/day-005.md) | 1070 | 2026-11-10 |
 
 ## How status is tracked
 
