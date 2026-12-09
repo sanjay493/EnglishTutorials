@@ -21,7 +21,7 @@ updated: {{DATE}}
 
 <!--
 AUTHOR NOTES (delete before publishing)
-- Target length: 750-1,200 words. Level {{LEVEL}} sets the ceiling, not the floor.
+- Target length: about 2,000 words (1,800-2,200) at every level. Level {{LEVEL}} sets the language, not the length.
 - Use short paragraphs. Explain one idea per paragraph.
 - British spelling first, American variant in brackets where it differs: colour (color), organise (organize), centre (center).
 - Every grammar point needs: rule, table, 3+ examples, 2+ common mistakes, and a contrast with the nearest confusing form.

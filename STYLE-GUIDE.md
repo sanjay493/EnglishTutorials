@@ -31,12 +31,12 @@ The level is a ceiling, not a target. A B1 lesson can use a B2 word if it is def
 
 | Level | Max sentence length | Tense range | New words per lesson | Target lesson length |
 | --- | --- | --- | --- | --- |
-| A1 | 12 words | present, `be`, `can`, basic past | 8 | 750-900 words |
-| A2 | 16 words | past, future, present perfect (intro) | 10 | 800-950 words |
-| B1 | 20 words | all simple tenses, first/second conditional, passive | 12 | 900-1,050 words |
-| B2 | 25 words | perfect tenses, third conditional, reported speech | 14 | 950-1,100 words |
-| C1 | 30 words | full range, inversion, nominalisation | 16 | 1,000-1,200 words |
-| C2 | No limit, but clarity first | full range, marked structures | 16 | 1,000-1,200 words |
+| A1 | 12 words | present, `be`, `can`, basic past | 8 | about 2,000 words (1,800-2,200) |
+| A2 | 16 words | past, future, present perfect (intro) | 10 | about 2,000 words (1,800-2,200) |
+| B1 | 20 words | all simple tenses, first/second conditional, passive | 12 | about 2,000 words (1,800-2,200) |
+| B2 | 25 words | perfect tenses, third conditional, reported speech | 14 | about 2,000 words (1,800-2,200) |
+| C1 | 30 words | full range, inversion, nominalisation | 16 | about 2,000 words (1,800-2,200) |
+| C2 | No limit, but clarity first | full range, marked structures | 16 | about 2,000 words (1,800-2,200) |
 
 At every level: **one** new grammar focus per lesson. Review structures may appear, but they are not explained again in full.
 
