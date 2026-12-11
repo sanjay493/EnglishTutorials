@@ -28,7 +28,7 @@ English 120: Zero to Confident
 
 | Day | Lesson | Words | Updated |
 | --- | --- | --- | --- |
-| 12 | [Always, Sometimes, Never: Habits and Time](days/day-012.md) | 0 | 2026-12-11 |
+| 12 | [Always, Sometimes, Never: Habits and Time](days/day-012.md) | 2324 | 2026-12-11 |
 | 11 | [Can You...? Ability and Permission](days/day-011.md) | 2077 | 2026-12-09 |
 | 10 | [Bigger, Better, Cheaper: Comparison](days/day-010.md) | 2018 | 2026-12-09 |
 | 9 | [Some Coffee, Any Sugar? Quantity](days/day-009.md) | 1976 | 2026-11-10 |
