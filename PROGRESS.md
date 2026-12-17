@@ -4,14 +4,14 @@
 
 ```text
 English 120: Zero to Confident
-██░░░░░░░░░░░░░░░░░░░░░░  12/120 lessons  (10%)
+███░░░░░░░░░░░░░░░░░░░░░  13/120 lessons  (11%)
 ```
 
-**12 of 120 lessons written.** 108 still planned.
+**13 of 120 lessons written.** 107 still planned.
 
 | Module | Level | Written | Progress |
 | --- | --- | --- | --- |
-| [1. Foundations](modules/01-foundations.md) | A1 | 12/15 | `██████████░░` |
+| [1. Foundations](modules/01-foundations.md) | A1 | 13/15 | `██████████░░` |
 | [2. Elementary](modules/02-elementary.md) | A2 | 0/15 | `░░░░░░░░░░░░` |
 | [3. Intermediate](modules/03-intermediate.md) | B1 | 0/15 | `░░░░░░░░░░░░` |
 | [4. Upper-Intermediate I](modules/04-upper-intermediate-one.md) | B2 | 0/15 | `░░░░░░░░░░░░` |
@@ -22,17 +22,17 @@ English 120: Zero to Confident
 
 ## Next up
 
-**Day 13 · Turn Left, Don't Stop: Instructions** — Imperatives; let's; object pronouns. Speaking: Giving instructions and directions. Writing: Write simple instructions.
+**Day 14 · Right Now: Present Continuous** — Present continuous: form, meaning, and spelling. Speaking: Phone call: what is happening now?. Writing: Postcard or text message.
 
 ## Recently added
 
 | Day | Lesson | Words | Updated |
 | --- | --- | --- | --- |
+| 13 | [Turn Left, Don't Stop: Instructions](days/day-013.md) | 2098 | 2026-12-18 |
 | 12 | [Always, Sometimes, Never: Habits and Time](days/day-012.md) | 2324 | 2026-12-11 |
 | 11 | [Can You...? Ability and Permission](days/day-011.md) | 2077 | 2026-12-09 |
 | 10 | [Bigger, Better, Cheaper: Comparison](days/day-010.md) | 2018 | 2026-12-09 |
 | 9 | [Some Coffee, Any Sugar? Quantity](days/day-009.md) | 1976 | 2026-11-10 |
-| 8 | [There Is a Table in the Room: Place](days/day-008.md) | 1831 | 2026-11-10 |
 
 ## How status is tracked
 
