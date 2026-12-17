@@ -28,7 +28,7 @@ English 120: Zero to Confident
 
 | Day | Lesson | Words | Updated |
 | --- | --- | --- | --- |
-| 13 | [Turn Left, Don't Stop: Instructions](days/day-013.md) | 2079 | 2026-12-17 |
+| 13 | [Turn Left, Don't Stop: Instructions](days/day-013.md) | 2098 | 2026-12-18 |
 | 12 | [Always, Sometimes, Never: Habits and Time](days/day-012.md) | 2324 | 2026-12-11 |
 | 11 | [Can You...? Ability and Permission](days/day-011.md) | 2077 | 2026-12-09 |
 | 10 | [Bigger, Better, Cheaper: Comparison](days/day-010.md) | 2018 | 2026-12-09 |
