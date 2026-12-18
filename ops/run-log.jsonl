@@ -2,3 +2,4 @@
 {"date":"2026-11-10","lessons":[6,7],"estTokens":5300,"model":"deepseek-v4.1-flash-free","note":"Questions and negatives, then Checkpoint 1 review; both passed check.mjs."}
 {"date":"2026-11-10","lessons":[8,9],"estTokens":7859,"model":"deepseek-v4.1-flash-free","note":"Written at 21:00 but the free quota ran out before commit; salvaged and published the next morning."}
 {"date":"2026-12-17","lessons":[13],"estTokens":4411,"model":"deepseek-v4.1-flash-free","note":"Imperatives, let's, object pronouns; one lesson as requested, checks passed."}
+{"date":"2026-12-18","lessons":[14],"estTokens":4528,"model":"deepseek-v4.1-flash-free","note":"Present continuous: form, meaning, -ing spelling; phone call and text message; one lesson as requested, checks passed."}
