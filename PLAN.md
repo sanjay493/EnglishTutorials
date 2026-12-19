@@ -66,7 +66,7 @@ Status: ✅ written · ⬜ planned. The live dashboard is [`PROGRESS.md`](PROGRE
 | 11 | [Day 11: Can You...? Ability and Permission](days/day-011.md) | can/can't for ability and permission | Skills, hobbies, and asking permission | A short application note | ✅ |
 | 12 | [Day 12: Always, Sometimes, Never: Habits and Time](days/day-012.md) | Adverbs of frequency; prepositions of time; time expressions | Habits, schedules, and appointments | Weekly schedule and a confirming email | ✅ |
 | 13 | [Day 13: Turn Left, Don't Stop: Instructions](days/day-013.md) | Imperatives; let's; object pronouns | Giving instructions and directions | Write simple instructions | ✅ |
-| 14 | Day 14: Right Now: Present Continuous | Present continuous: form, meaning, and spelling | Phone call: what is happening now? | Postcard or text message | ⬜ |
+| 14 | [Day 14: Right Now: Present Continuous](days/day-014.md) | Present continuous: form, meaning, and spelling | Phone call: what is happening now? | Postcard or text message | ✅ |
 | 15 | Day 15: Assessment 1: Your First 15 Days | A1 consolidation and error review | Role-play: meet and greet | Guided writing task (80 words) | ⬜ |
 
 ### Module 2 · Elementary (A2) · Days 16-30
