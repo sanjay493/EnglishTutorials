@@ -1,6 +1,6 @@
 # Module 1 · Foundations
 
-**Level:** A1 · **Days:** 1-15 · **Written:** 14/15
+**Level:** A1 · **Days:** 1-15 · **Written:** 15/15
 
 > Build a correct simple sentence, introduce yourself, and handle everyday basics with confidence.
 
@@ -26,7 +26,7 @@ You can introduce yourself, ask and answer simple questions, and write 60 words 
 | 12 | [Always, Sometimes, Never: Habits and Time](../days/day-012.md) | Adverbs of frequency; prepositions of time; time expressions | Habits, schedules, and appointments | Weekly schedule and a confirming email | ✅ |
 | 13 | [Turn Left, Don't Stop: Instructions](../days/day-013.md) | Imperatives; let's; object pronouns | Giving instructions and directions | Write simple instructions | ✅ |
 | 14 | [Right Now: Present Continuous](../days/day-014.md) | Present continuous: form, meaning, and spelling | Phone call: what is happening now? | Postcard or text message | ✅ |
-| 15 | Assessment 1: Your First 15 Days | A1 consolidation and error review | Role-play: meet and greet | Guided writing task (80 words) | ⬜ |
+| 15 | [Assessment 1: Your First 15 Days](../days/day-015.md) | A1 consolidation and error review | Role-play: meet and greet | Guided writing task (80 words) | ✅ |
 
 ## How to work through this module
 

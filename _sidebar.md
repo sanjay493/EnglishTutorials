@@ -23,6 +23,7 @@
     - [Day 12 · Always, Sometimes, Never: Habits and Time](days/day-012.md)
     - [Day 13 · Turn Left, Don't Stop: Instructions](days/day-013.md)
     - [Day 14 · Right Now: Present Continuous](days/day-014.md)
+    - [Day 15 · Assessment 1: Your First 15 Days](days/day-015.md)
 - **2 · Elementary (A2)**
   - [Overview](modules/02-elementary.md)
 - **3 · Intermediate (B1)**
